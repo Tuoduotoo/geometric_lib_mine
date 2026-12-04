@@ -10,7 +10,7 @@ class SquareAreaTestCase(unittest.TestCase):
         self.assertEqual(square.area(0), 0)
 
     def test_area_small(self):
-        self.assertEqual(square.area(0.0001), 0.0001 ** 2)
+        self.assertEqual(square.area(0.0001), 0.00000001)
 
     def test_area_large(self):
         self.assertEqual(square.area(1e6), 1e12)
